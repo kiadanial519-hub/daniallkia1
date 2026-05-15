@@ -2,7 +2,7 @@ from fastapi import FastAPI, Request
 import requests
 
 TOKEN = "BOT_TOKEN"
-ADMIN_CHAT_ID = "ADMIN_ID"
+ADMIN_CHAT_ID = "daniallkia1"
 
 BALE_API = f"https://tapi.bale.ai/bot{TOKEN}"
 
